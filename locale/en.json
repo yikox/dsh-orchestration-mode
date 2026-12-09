@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Orchestration mode",
+    "description": "Select 编排模式 (Orchestration mode) in a new conversation. The lead keeps the full Standard tool set, proposes a plan after discussion, and coordinates implementation and verification once approved. Set the execution Agent’s model, reasoning effort, and preset for planned work here. Session permissions and approval rules are unchanged."
+  }
+}
