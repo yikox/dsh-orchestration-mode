@@ -16,4 +16,10 @@
 
 编排不改变 DSH 的沙箱、权限和审批规则。普通聊天中的计划确认由提示词引导，不是权限校验。原生 `/plan` 下工具仍可见，不实施计划；专用委派和人工运行卡在计划模式生效或待切换时不能启动。需要在原会话审阅并亲自运行命令时，可另行安装并启用 [`dsh-user-run-card@0.2.21`](https://www.npmjs.com/package/dsh-user-run-card/v/0.2.21)。
 
+## 发版
+
+提高 [`package.json`](package.json) 的稳定版本号并推送 `main`，[GitHub Actions](.github/workflows/publish.yml) 会发布新的 npm 版本；已发布的版本不会重发。Actions 中手动运行只检查打包，不发布。
+
+首次自动发版前，在 npm 的 [Trusted Publishing](https://docs.npmjs.com/trusted-publishers/) 中授权仓库 `yikox/dsh-orchestration-mode` 的 `publish.yml`，环境填 `npm-publish`，权限选 `npm publish`。在新版本准备好后再建立连接，并及时完成第一次发布。不需要保存 npm 令牌。
+
 MIT 许可，见 [LICENSE](LICENSE)。
